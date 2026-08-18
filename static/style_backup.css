@@ -1,0 +1,688 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #070707;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    background: rgba(7, 7, 7, 0.88);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255, 210, 31, 0.12);
+
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+
+    font-size: 27px;
+    font-weight: 1000;
+    letter-spacing: 4px;
+}
+
+.logo span {
+    color: #ffd21f;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #999;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.25s;
+}
+
+.nav-links a:hover {
+    color: #ffd21f;
+}
+
+.discord-button {
+    background: #ffd21f;
+    color: #080808;
+
+    text-decoration: none;
+
+    padding: 11px 20px;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 900;
+
+    transition: 0.25s;
+}
+
+.discord-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(255, 210, 31, 0.25);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 850px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 150px 10% 100px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            rgba(255, 210, 31, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #070707,
+            #0d0d09
+        );
+}
+
+.hero-content {
+    max-width: 800px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border: 1px solid rgba(255, 210, 31, 0.4);
+
+    background: rgba(255, 210, 31, 0.07);
+
+    color: #ffd21f;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(60px, 8vw, 120px);
+
+    line-height: 0.9;
+
+    font-weight: 1000;
+
+    letter-spacing: -5px;
+}
+
+.hero h1 span {
+    color: #ffd21f;
+
+    text-shadow:
+        0 0 35px rgba(255, 210, 31, 0.18);
+}
+
+.hero p {
+    max-width: 600px;
+
+    margin-top: 30px;
+
+    color: #999;
+
+    font-size: 18px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+
+    margin-top: 40px;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 15px 25px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 6px;
+
+    transition: 0.25s;
+}
+
+.primary-button {
+    background: #ffd21f;
+    color: #080808;
+}
+
+.primary-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 30px rgba(255, 210, 31, 0.25);
+}
+
+.secondary-button {
+    border: 1px solid #333;
+    color: white;
+}
+
+.secondary-button:hover {
+    background: #151515;
+    border-color: #ffd21f;
+    color: #ffd21f;
+}
+
+.hero-glow {
+    position: absolute;
+
+    width: 550px;
+    height: 550px;
+
+    right: 3%;
+    top: 20%;
+
+    background: #ffd21f;
+
+    filter: blur(190px);
+
+    opacity: 0.10;
+}
+
+
+/* =========================
+   STATS
+========================= */
+
+.stats {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid #202020;
+    border-bottom: 1px solid #202020;
+
+    background: #0c0c0c;
+}
+
+.stat {
+    text-align: center;
+
+    padding: 45px 20px;
+
+    border-right: 1px solid #202020;
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+.stat h2 {
+    font-size: 28px;
+
+    color: #ffd21f;
+
+    letter-spacing: 1px;
+}
+
+.stat p {
+    color: #666;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    padding: 120px 10%;
+}
+
+.dark-section {
+    background: #0b0b0b;
+}
+
+.section-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.section-heading span {
+    color: #ffd21f;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+
+    letter-spacing: -1px;
+}
+
+.section-description {
+    color: #888;
+
+    max-width: 600px;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   COMMUNITY CARDS
+========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+    padding: 35px;
+
+    background: #101010;
+
+    border: 1px solid #202020;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+
+    border-color: #ffd21f;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.card-icon {
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #777;
+}
+
+
+/* =========================
+   PLAYERS
+========================= */
+
+.players {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.player-card {
+    position: relative;
+
+    padding: 35px;
+
+    min-height: 260px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #151515,
+            #0c0c0c
+        );
+
+    border: 1px solid #242424;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.player-card:hover {
+    border-color: #ffd21f;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.player-number {
+    position: absolute;
+
+    top: 15px;
+    right: 20px;
+
+    color: #292929;
+
+    font-size: 40px;
+
+    font-weight: 900;
+}
+
+.player-avatar {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #ffd21f;
+    color: #080808;
+
+    font-size: 25px;
+    font-weight: 900;
+
+    margin-bottom: 15px;
+
+    box-shadow:
+        0 0 30px rgba(255, 210, 31, 0.15);
+}
+
+.player-card h3 {
+    font-size: 24px;
+}
+
+.player-card p {
+    color: #777;
+}
+
+.player-status {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #35d47c;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.content-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.content-card {
+    background: #101010;
+
+    border: 1px solid #202020;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #ffd21f;
+}
+
+.content-placeholder {
+    height: 250px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 210, 31, 0.08),
+            transparent 60%
+        ),
+        linear-gradient(
+            135deg,
+            #161616,
+            #0b0b0b
+        );
+
+    color: #333;
+
+    font-size: 30px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+}
+
+.content-info {
+    padding: 25px;
+}
+
+.content-info p {
+    color: #777;
+}
+
+.content-link {
+    display: inline-block;
+
+    margin-top: 18px;
+
+    color: #ffd21f;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+.content-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+
+.links-section {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 210, 31, 0.07),
+            transparent 50%
+        ),
+        #070707;
+}
+
+.links {
+    max-width: 700px;
+}
+
+.link-button {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 22px 25px;
+
+    margin-bottom: 12px;
+
+    background: #101010;
+
+    border: 1px solid #222;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.25s;
+}
+
+.link-button:hover {
+    background: #151515;
+
+    border-color: #ffd21f;
+
+    color: #ffd21f;
+
+    padding-left: 32px;
+
+    box-shadow:
+        0 0 25px rgba(255, 210, 31, 0.06);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 60px 10%;
+
+    background: #050505;
+
+    border-top: 1px solid #1c1c1c;
+}
+
+.footer-logo {
+    font-size: 27px;
+
+    font-weight: 1000;
+
+    letter-spacing: 4px;
+}
+
+.footer-logo span {
+    color: #ffd21f;
+}
+
+footer p {
+    color: #666;
+
+    margin-top: 10px;
+}
+
+.copyright {
+    font-size: 12px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 750px;
+
+        padding: 130px 7% 80px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards,
+    .players,
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 80px 7%;
+    }
+
+    .discord-button {
+        padding: 9px 12px;
+    }
+}
